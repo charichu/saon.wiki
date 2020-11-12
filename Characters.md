@@ -1,6 +1,4 @@
-# Documentation for the characters-service
-
-so far the most important part and core of the app:
+Documentation for the characters-service, so far the most important part and core of the app:
 
 # Use Case
 CRUD for characters after the JSON import
