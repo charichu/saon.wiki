@@ -9,7 +9,10 @@ CRUD for characters after the JSON import
 ### POST
 Requires Auth, and JSON input in form of:
 {"name":"Alrik", "stats": "Einsamer Wanderer"}
+
 ****_**If you use the API to directly post a character you have to stringify the JSON first!**_****
+
+
 Saves the character with the userId from the request to characters-mongodb
 After that publishes the CharacterCreatedEvent
 
